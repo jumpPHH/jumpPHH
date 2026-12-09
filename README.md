@@ -118,12 +118,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jumpPHH&layout=compact&hide_border=true&theme=material-palenight&bg_color=20232a&title_color=58A6FF&text_color=fff&count_private=true&exclude_repo=Face-Transfer-Application" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=jumpPHH&show_icons=true&hide_border=true&theme=material-palenight&bg_color=20232a&icon_color=58A6FF&text_color=fff&title_color=58A6FF&count_private=true" />
-  </a>
+  <img height="190" src="./assets/langs.svg" alt="Most used languages" />
+  <img height="190" src="./assets/stats.svg" alt="GitHub stats" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A371F7,50:3572A5,100:E34C26&height=90&section=footer" width="100%"/>
