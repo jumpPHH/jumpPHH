@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="190" viewBox="0 0 380 190" role="img" aria-label="HanHee Park's GitHub Stats">
+  <rect x="0.5" y="0.5" rx="8" width="379" height="189" fill="#20232a" stroke="#2f3541"/>
+  <text x="24" y="34" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#58A6FF">HanHee Park's GitHub Stats</text>
+  <circle cx="30" cy="62" r="4" fill="#58A6FF"/>
+  <text x="44" y="66" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#ffffff">Total Stars Earned</text>
+  <text x="360" y="66" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="end">3</text>
+  <circle cx="30" cy="83" r="4" fill="#58A6FF"/>
+  <text x="44" y="87" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#ffffff">Total Commits (public)</text>
+  <text x="360" y="87" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="end">133</text>
+  <circle cx="30" cy="104" r="4" fill="#58A6FF"/>
+  <text x="44" y="108" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#ffffff">Total PRs</text>
+  <text x="360" y="108" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="end">0</text>
+  <circle cx="30" cy="125" r="4" fill="#58A6FF"/>
+  <text x="44" y="129" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#ffffff">Total Issues</text>
+  <text x="360" y="129" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="end">0</text>
+  <circle cx="30" cy="146" r="4" fill="#58A6FF"/>
+  <text x="44" y="150" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#ffffff">Public Repos</text>
+  <text x="360" y="150" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="end">3</text>
+  <circle cx="30" cy="167" r="4" fill="#58A6FF"/>
+  <text x="44" y="171" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#ffffff">Followers</text>
+  <text x="360" y="171" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="end">2</text>
+</svg>
